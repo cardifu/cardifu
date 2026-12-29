@@ -7,15 +7,15 @@
 </p>
 
 <p align="center">
-<a href="https://cardifu.com">
+<a href="https://www.cardifu.com">
 <img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-Visit_Cardifu-111827?style=for-the-badge" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://cardifu.com">Website</a> •
+<a href="https://www.cardifu.com">Website</a> •
 <a href="https://github.com/Cardifu">GitHub</a> •
-<a href="https://cardifu.com">Discover Cardifu</a>
+<a href="https://www.cardifu.com">Discover Cardifu</a>
 </p>
 
 🌍 About Cardifu
@@ -61,20 +61,20 @@ A vision for the future of payments
 Want to learn more about Cardifu?
 
 <p align="center">
-<a href="https://cardifu.com">
+<a href="https://www.cardifu.com">
 <img src="https://img.shields.io/badge/VISIT_OUR_WEBSITE-cardifu.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 </p>
 
 <p align="center">
-<a href="https://cardifu.com"><strong>Discover our platform →</strong></a>
+<a href="https://www.cardifu.com"><strong>Discover our platform →</strong></a>
 </p>
 
 📬 Get in Touch
 
 For business inquiries, collaborations, and general information:
 
-Website: https://cardifu.com
+Website: https://www.cardifu.com
 GitHub: https://github.com/Cardifu
 Email: [Your Business Email]
 
