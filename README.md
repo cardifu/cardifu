@@ -76,7 +76,7 @@ For business inquiries, collaborations, and general information:
 
 Website: https://www.cardifu.com
 GitHub: https://github.com/Cardifu
-Email: [Your Business Email]
+Email: info@cardifu.com
 
 <p align="center">
 <strong>CARDIFU</strong>
